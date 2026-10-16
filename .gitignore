@@ -1,0 +1,7 @@
+# Full-resolution originals and upload backups stay on this computer only;
+# the site uses the resized copies in images/web/
+images/*.jpg
+images/*.jpeg
+images/*.JPG
+images/uploads-*/
+__pycache__/

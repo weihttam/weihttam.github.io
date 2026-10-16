@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Photography by Matthiew Harjanto: people, streets, animals and places in Singapore, Shanghai and Hangzhou.">
+  <title>Matthiew Harjanto Photography</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Scroll animations only hide content once we know scripts are running -->
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<!-- All visible text comes from js/content.js; the text below is only a fallback. Edit content.js, or use "Edit text" on the page. -->
+<header class="top">
+  <div class="wrap bar">
+    <a class="mark" href="#top" data-edit="site.name">Matthiew Harjanto</a>
+    <nav aria-label="Sections">
+      <a href="#work" data-edit="nav.work">Work</a><a href="#about" data-edit="nav.about">About</a><a href="#contact" data-edit="nav.contact">Contact</a>
+    </nav>
+  </div>
+  <div class="progress" aria-hidden="true"></div>
+</header>
+
+<main id="top">
+  <section class="hero wrap">
+    <figure class="hero-print">
+      <img src="images/web/hero.jpg" width="2146" height="1429" alt="A white dog lying on a lawn beside a ball, trees and city haze glowing gold behind it at sunrise" fetchpriority="high">
+      <figcaption class="hero-cap" data-edit="hero.caption">Half-time · Botanic Gardens, Singapore</figcaption>
+    </figure>
+    <div class="hero-title">
+      <h1 data-edit="hero.title" data-reveal="mask">Matthiew <em>Harjanto</em></h1>
+      <div class="hero-side">
+        <span class="plate" data-edit="hero.tagline" data-reveal="spread">Photography · Singapore, Shanghai, Hangzhou</span>
+        <p data-edit="hero.intro" data-reveal="rise">People, streets and animals, mostly found on early mornings and long walks.</p>
+        <div class="cta" data-reveal="rise"><a class="btn" href="#work" data-edit="hero.button">See the work</a><a class="textlink" href="#contact" data-edit="hero.link">Get in touch</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="work" class="wrap section">
+    <div class="sec-head">
+      <div><span class="label-caps" data-edit="work.label" data-reveal="spread">Portfolio</span><h2 data-edit="work.title" data-reveal="mask">Selected <em>work</em></h2></div>
+      <div class="rooms" id="rooms" aria-label="Filter by category" data-reveal="rise"></div>
+    </div>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section id="about" class="wrap section">
+    <div class="about">
+      <img class="about-print" data-reveal="shutter" src="images/web/about-portrait.jpg" width="1336" height="2000" alt="Me holding my camera up to one eye, photographing you back">
+      <div class="about-text">
+        <span class="label-caps" data-edit="about.label" data-reveal="spread">About</span>
+        <h2 data-edit="about.title" data-reveal="mask">I photograph what makes me <em>stop walking.</em></h2>
+        <p class="big" data-edit="about.lead" data-reveal="rise">Early light, wet streets, people caught mid-moment, and the occasional animal that wanders into frame.</p>
+        <p data-edit="about.text1" data-reveal="rise">My work moves between street, portrait and travel photography. Most of it is made in Singapore, Shanghai and Hangzhou with a Sony α6400 and a single zoom lens, using whatever light is available.</p>
+        <p data-edit="about.text2" data-reveal="rise">I'm drawn to small, specific things: a puddle full of neon, a groundskeeper standing beside a sculpture, a dog that has given up on the game.</p>
+        <div class="facts" data-reveal="rise">
+          <div><b data-edit="about.fact1.number" data-count>21</b><span data-edit="about.fact1.label">photographs in the portfolio</span></div>
+          <div><b data-edit="about.fact2.number" data-count>3</b><span data-edit="about.fact2.label">cities photographed</span></div>
+          <div><b data-edit="about.fact3.number" data-count>1</b><span data-edit="about.fact3.label">camera and lens</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="contact" class="wrap section">
+    <div class="contact">
+      <div class="contact-side">
+        <span class="label-caps" data-edit="contact.label" data-reveal="spread">Contact</span>
+        <h2 data-edit="contact.title" data-reveal="mask">Let's <em>talk.</em></h2>
+        <p data-edit="contact.intro" data-reveal="rise">Have a question about a photo, or an idea in mind? Send me a message.</p>
+        <div class="addr" data-reveal="rise"><span id="email" data-edit="contact.email">matthiewh19@gmail.com</span><button class="smallbtn" type="button" id="copyEmail">Copy</button></div>
+      </div>
+      <form id="inquiry" novalidate data-reveal="rise">
+        <div class="field"><label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" required></div>
+        <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+        <div class="field"><label for="f-type">About</label>
+          <select id="f-type" name="type">
+            <option>General enquiry</option><option>A photo on this site</option><option>Working together</option><option>Something else</option>
+          </select>
+        </div>
+        <div class="field full"><label for="f-msg">Message</label><textarea id="f-msg" name="message" required></textarea></div>
+        <div class="form-foot">
+          <button class="btn" type="submit">Copy my message</button>
+          <p class="status" id="status" role="status"></p>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot"><span data-edit="footer.left">© 2026 Matthiew Harjanto</span><span data-edit="footer.right">Shot on a Sony α6400</span></div>
+</footer>
+
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <div class="lb-top"><span class="label-caps" id="lbCount"></span><button class="smallbtn" id="lbClose" type="button">Close · Esc</button></div>
+  <div class="lb-stage" id="lbStage"></div>
+  <div class="lb-cap">
+    <div><h3 id="lbTitle"></h3><p id="lbMeta"></p></div>
+    <div class="lb-nav"><button class="smallbtn" id="lbPrev" type="button">← Prev</button><button class="smallbtn" id="lbNext" type="button">Next →</button></div>
+  </div>
+</div>
+
+<script src="js/content.js"></script>
+<script src="js/main.js"></script>
+<script src="js/editor.js"></script>
+</body>
+</html>

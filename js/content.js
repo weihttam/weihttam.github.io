@@ -1,0 +1,277 @@
+// Text for the website. Edit it here in any text editor, or open the site on your
+// computer, click "Edit text", change things on the page and press Save.
+// Wrap words in *asterisks* to show them in gold italics.
+window.SITE_CONTENT = {
+  "text": {
+    "site.title": "Matthiew Harjanto Photography",
+    "site.name": "Matthiew Harjanto",
+    "nav.work": "Work",
+    "nav.about": "About",
+    "nav.contact": "Contact",
+    "hero.title": "Matthiew *Harjanto*",
+    "hero.caption": "Half-time · Botanic Gardens, Singapore",
+    "hero.tagline": "PHOTOGRAPHY · SINGAPORE",
+    "hero.intro": "People, streets and animals, mostly found on early mornings and long walks.",
+    "hero.button": "See the work",
+    "hero.link": "Get in touch",
+    "work.label": "Portfolio",
+    "work.title": "Selected *work*",
+    "about.label": "About",
+    "about.title": "I photograph what makes me *stop walking.*",
+    "about.lead": "Early light, wet streets, people caught mid-moment, and the occasional animal that wanders into frame.",
+    "about.text1": "My work moves between street, portrait and travel photography. Most of it is made in Singapore, with a Sony a6400 body and Tamron 17-70mm f/2.8 lens.",
+    "about.text2": "I'm drawn to small, specific things: a puddle full of neon, a groundskeeper standing beside a sculpture, a dog that has given up on the game.",
+    "about.fact1.number": "21",
+    "about.fact1.label": "photographs in the portfolio",
+    "about.fact2.number": "3",
+    "about.fact2.label": "cities photographed",
+    "about.fact3.number": "1",
+    "about.fact3.label": "camera and lens",
+    "contact.label": "Contact",
+    "contact.title": "Let's *talk.*",
+    "contact.intro": "Have a question about a photo, or an idea in mind? Send me a message.",
+    "contact.email": "matthiewh19@gmail.com",
+    "footer.left": "© 2026 Matthiew Harjanto",
+    "footer.right": "Shot on a Sony a6400"
+  },
+  "categories": {
+    "people": "People",
+    "places": "Places",
+    "streets": "Streets",
+    "animals": "Animals"
+  },
+  "photos": [
+    {
+      "file": "MBH00120_01.jpg",
+      "w": 4591,
+      "h": 6549,
+      "cat": "places",
+      "title": "Halfway out",
+      "place": "MacRitchie Reservoir, Singapore",
+      "date": "April 2026",
+      "tech": "70mm · f/2.8 · 1/640s · ISO 100",
+      "alt": "A covered pavilion on a brick pier over a reservoir, two people at its railing, rainforest behind"
+    },
+    {
+      "file": "MBH00440_01.jpg",
+      "w": 6132,
+      "h": 4298,
+      "cat": "people",
+      "title": "Back to the skyline",
+      "place": "Singapore River, Singapore",
+      "date": "April 2026",
+      "tech": "70mm · f/2.8 · 1/1250s · ISO 400",
+      "alt": "A young man in a cream \"Youth\" T-shirt seen from behind, looking toward the city skyline by the river"
+    },
+    {
+      "file": "nanjing-neon.jpg",
+      "w": 1212,
+      "h": 2000,
+      "cat": "streets",
+      "title": "Puddle light",
+      "place": "Nanjing Road, Shanghai",
+      "date": "",
+      "tech": "",
+      "alt": "Neon shop signs along a pedestrian street at night, people with umbrellas reflected in the wet paving"
+    },
+    {
+      "file": "MBH01820.jpg",
+      "w": 1402,
+      "h": 2000,
+      "cat": "streets",
+      "title": "No. 150",
+      "place": "Nanjing Road, Shanghai",
+      "date": "June 2026",
+      "tech": "70mm · f/14 · 1/8s · ISO 100",
+      "alt": "A woman standing still at a red vending machine while blurred pedestrians stream past"
+    },
+    {
+      "file": "MBH00966_02.jpg",
+      "w": 5939,
+      "h": 4163,
+      "cat": "animals",
+      "title": "Half-time",
+      "place": "Botanic Gardens, Singapore",
+      "date": "May 2026",
+      "tech": "70mm · f/2.8 · 1/320s · ISO 100",
+      "alt": "A white dog lying on a lawn beside a ball, trees and city haze glowing gold behind it"
+    },
+    {
+      "file": "MBH02581.jpg",
+      "w": 2000,
+      "h": 1402,
+      "cat": "places",
+      "title": "Lights on at Leifeng",
+      "place": "Leifeng Pagoda, Hangzhou",
+      "date": "June 2026",
+      "tech": "30mm · f/2.8 · 1/125s · ISO 320",
+      "alt": "A tall pagoda lit gold on every tier, framed by dark trees against a grey evening sky"
+    },
+    {
+      "file": "heron.jpg",
+      "w": 1402,
+      "h": 2000,
+      "cat": "animals",
+      "title": "Night shift",
+      "place": "West Lake, Hangzhou",
+      "date": "June 2026",
+      "tech": "70mm · f/2.8 · 1/250s · ISO 1600",
+      "alt": "A black-crowned night heron perched among leafy branches, seen from below"
+    },
+    {
+      "file": "MBH00974.jpg",
+      "w": 6477,
+      "h": 4540,
+      "cat": "people",
+      "title": "7:21 a.m.",
+      "place": "Botanic Gardens, Singapore",
+      "date": "May 2026",
+      "tech": "70mm · f/2.8 · 1/640s · ISO 160",
+      "alt": "A young woman in glasses and a dark T-shirt smiling, backlit by hazy golden sunlight through trees"
+    },
+    {
+      "file": "MBH00929.jpg",
+      "w": 3134,
+      "h": 4470,
+      "cat": "places",
+      "title": "Ring flare",
+      "place": "Botanic Gardens, Singapore",
+      "date": "May 2026",
+      "tech": "70mm · f/13 · 1/320s · ISO 800",
+      "alt": "The sun as a white disc in an orange sky, silhouetted trees and faint tower blocks in the haze"
+    },
+    {
+      "file": "tofu.jpg",
+      "w": 1212,
+      "h": 2000,
+      "cat": "streets",
+      "title": "One square, please",
+      "place": "Wulin Night Market, Hangzhou",
+      "date": "",
+      "tech": "",
+      "alt": "A hand lifting a slab of spiced tofu from a tray with a metal spatula, spring onion scattered on top"
+    },
+    {
+      "file": "MBH00444.jpg",
+      "w": 5846,
+      "h": 4098,
+      "cat": "streets",
+      "title": "River traffic",
+      "place": "Singapore River, Singapore",
+      "date": "April 2026",
+      "tech": "55mm · f/5.6 · 1/640s · ISO 640",
+      "alt": "A wooden tour boat full of passengers passing beneath a white suspension bridge"
+    },
+    {
+      "file": "MBH02916.jpg",
+      "w": 1402,
+      "h": 2000,
+      "cat": "animals",
+      "title": "Found something",
+      "place": "Longjing Village, Hangzhou",
+      "date": "June 2026",
+      "tech": "53mm · f/2.8 · 1/250s · ISO 400",
+      "alt": "A black and tan puppy sniffing along a path of dry twigs between green bushes, looking up at the camera"
+    },
+    {
+      "file": "MBH00927.jpg",
+      "w": 5942,
+      "h": 4165,
+      "cat": "people",
+      "title": "Incoming",
+      "place": "Botanic Gardens, Singapore",
+      "date": "May 2026",
+      "tech": "70mm · f/5 · 1/320s · ISO 1250",
+      "alt": "A young woman sitting on the grass reaching for a volleyball in mid-air while a fluffy dog watches"
+    },
+    {
+      "file": "zoom-temple.jpg",
+      "w": 1202,
+      "h": 2000,
+      "cat": "places",
+      "title": "Pulled in",
+      "place": "Jing'an Temple, Shanghai",
+      "date": "June 2026",
+      "tech": "30mm · f/14.0 · 1/15s · ISO 100",
+      "alt": "A zoom-blurred view of a temple courtyard with a stone pagoda, golden roofs and a glass tower behind"
+    },
+    {
+      "file": "MBH01320.jpg",
+      "w": 2000,
+      "h": 1402,
+      "cat": "streets",
+      "title": "Open late",
+      "place": "The Bund, Shanghai",
+      "date": "June 2026",
+      "tech": "17mm · f/2.8 · 1/125s · ISO 200",
+      "alt": "A brightly lit convenience store front with green and red signage at night"
+    },
+    {
+      "file": "MBH02446.jpg",
+      "w": 2000,
+      "h": 1402,
+      "cat": "places",
+      "title": "Hump bridge",
+      "place": "Hangzhou, China",
+      "date": "June 2026",
+      "tech": "70mm · f/10 · 1/250s · ISO 500",
+      "alt": "An arched stone footbridge over a lake, willow trees and a small pavilion on the far shore"
+    },
+    {
+      "file": "MBH01808.jpg",
+      "w": 1402,
+      "h": 2000,
+      "cat": "streets",
+      "title": "Tenant upstairs",
+      "place": "Nanjing Road, Shanghai",
+      "date": "June 2026",
+      "tech": "70mm · f/2.8 · 1/200s · ISO 100",
+      "alt": "A giant inflatable cartoon duck in a yellow hat lying across the balcony of an old brick building"
+    },
+    {
+      "file": "MBH00906.jpg",
+      "w": 6696,
+      "h": 4694,
+      "cat": "people",
+      "title": "Same sun, different camera",
+      "place": "Botanic Gardens, Singapore",
+      "date": "May 2026",
+      "tech": "64mm · f/2.8 · 1/250s · ISO 125",
+      "alt": "A young man seen from behind photographing a red sunrise over hazy hills"
+    },
+    {
+      "file": "MBH00157_01.jpg",
+      "w": 6696,
+      "h": 4694,
+      "cat": "places",
+      "title": "Leaf litter",
+      "place": "MacRitchie, Singapore",
+      "date": "April 2026",
+      "tech": "70mm · f/2.8 · 1/250s · ISO 640",
+      "alt": "A man in a white T-shirt walking away down a leaf-covered trail through dense rainforest"
+    },
+    {
+      "file": "MBH00976.jpg",
+      "w": 3915,
+      "h": 5621,
+      "cat": "streets",
+      "title": "Coworkers",
+      "place": "Botanic Gardens, Singapore",
+      "date": "May 2026",
+      "tech": "70mm · f/2.8 · 1/640s · ISO 320",
+      "alt": "A groundskeeper with a litter picker standing on a lawn beside a blocky bronze human sculpture"
+    },
+    {
+      "file": "MBH00892.jpg",
+      "w": 6696,
+      "h": 4694,
+      "cat": "places",
+      "title": "Forfeit",
+      "place": "Botanic Gardens, Singapore",
+      "date": "May 2026",
+      "tech": "39mm · f/2.8 · 1/250s · ISO 400",
+      "alt": "A worn red and white volleyball on a lawn, trees silhouetted against a peach sunrise sky"
+    }
+  ],
+  "gear": "Sony α6400 · 17–70mm f/2.8"
+};
