@@ -60,4 +60,16 @@ People who have turned on "reduce motion" (Windows: Settings â€º Accessibility â
 
 ## Putting it online
 
-Move the full-resolution originals in `images/` somewhere else first (they total about 260 MB and the site doesn't use them), then upload the folder to any static host, for example Netlify (drag and drop the folder), GitHub Pages or Cloudflare Pages.
+The site is published with GitHub Pages at **https://nekolight.github.io**, from the repository https://github.com/nekolight/nekolight.github.io.
+
+To publish changes (after editing text, adding photos, and so on), run these in this folder:
+
+```bash
+git add -A
+git commit -m "Update site"
+git push
+```
+
+The live site updates about a minute later. Reload with Ctrl+F5 if you still see the old version.
+
+Your full-resolution originals in `images/` and the backups in `images/uploads-*` are never uploaded (see `.gitignore`); only the resized copies in `images/web/` are.
