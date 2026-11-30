@@ -60,7 +60,7 @@ People who have turned on "reduce motion" (Windows: Settings â€º Accessibility â
 
 ## Putting it online
 
-The site is published with GitHub Pages at **https://weihttam.github.io/nekolight.github.io/**, from the repository https://github.com/weihttam/nekolight.github.io.
+The site is published with GitHub Pages at **https://weihttam.github.io**, from the repository https://github.com/weihttam/weihttam.github.io.
 
 To publish changes (after editing text, adding photos, and so on), run these in this folder:
 
